@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Process",
+  "Name": "DownloadInvoiceAttachmentsFromGmailAndUploadToGoogleDrive",
+  "Description": "I want to download the emails,from gmail, attachment pdf files, from every email that is titled Invoice, then save the downloaded attachments into google drive",
+  "MainFile": "Main.xaml"
+}
